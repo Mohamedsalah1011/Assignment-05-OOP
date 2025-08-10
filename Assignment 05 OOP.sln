@@ -1,0 +1,48 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IShape", "InterFace\IShape.csproj", "{16547AE4-F20D-4680-8D98-99F8D252DF30}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Shape", "Shape", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Authentication", "Authentication", "{57A26F45-8E99-4735-87E6-F32BFA0E8E4A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IAuthentication", "Authentication_\IAuthentication.csproj", "{2EC94E95-4927-4B64-9D0F-F91AE6725464}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "NotificationService", "NotificationService", "{7968C838-C892-48B7-9B01-9BAB61577E59}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "INotificationService", "INotificationService\INotificationService.csproj", "{305E6D57-C07B-4B5A-B056-307C50DFEE5D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{16547AE4-F20D-4680-8D98-99F8D252DF30}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{16547AE4-F20D-4680-8D98-99F8D252DF30}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{16547AE4-F20D-4680-8D98-99F8D252DF30}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{16547AE4-F20D-4680-8D98-99F8D252DF30}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2EC94E95-4927-4B64-9D0F-F91AE6725464}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2EC94E95-4927-4B64-9D0F-F91AE6725464}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2EC94E95-4927-4B64-9D0F-F91AE6725464}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2EC94E95-4927-4B64-9D0F-F91AE6725464}.Release|Any CPU.Build.0 = Release|Any CPU
+		{305E6D57-C07B-4B5A-B056-307C50DFEE5D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{305E6D57-C07B-4B5A-B056-307C50DFEE5D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{305E6D57-C07B-4B5A-B056-307C50DFEE5D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{305E6D57-C07B-4B5A-B056-307C50DFEE5D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{16547AE4-F20D-4680-8D98-99F8D252DF30} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{2EC94E95-4927-4B64-9D0F-F91AE6725464} = {57A26F45-8E99-4735-87E6-F32BFA0E8E4A}
+		{305E6D57-C07B-4B5A-B056-307C50DFEE5D} = {7968C838-C892-48B7-9B01-9BAB61577E59}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D957B21E-4AD2-468C-A867-549D4D711A5F}
+	EndGlobalSection
+EndGlobal
